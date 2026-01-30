@@ -1,0 +1,94 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #ff7f7f;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      background: #ff8f8f;
+      padding: 30px;
+      border-radius: 20px;
+      width: 400px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    /* 🍅 Tomato icon */
+    .tomato {
+      width: 100px;
+      height: 100px;
+      margin: 0 auto 10px;
+    }
+
+    h2 {
+      color: white;
+      margin-bottom: 15px;
+      font-size: 35px;
+      color: white;
+      font-weight:bolder;
+    }
+
+    .modes button {
+      border: none;
+      padding: 6px 14px;
+      border-radius: 20px;
+      margin: 5px;
+      cursor: pointer;
+      background: rgba(255,255,255,0.3);
+      color: white;
+    }
+
+    .modes .active {
+      background: white;
+      color: #ff6b6b;
+    }
+
+    .time {
+      font-size: 48px;
+      color: white;
+      margin: 25px 0;
+      font-weight: bold;
+    }
+
+    .progress {
+      width: 100%;
+      height: 6px;
+      background: rgba(255,255,255,0.4);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 20px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: white;
+    }
+
+    .controls button {
+      border: none;
+      padding: 8px 18px;
+      border-radius: 20px;
+      margin: 5px;
+      cursor: pointer;
+      color: white;
+    }
+
+    .start { background: #e74c3c; }
+    .pause { background: #3498db; }
+    .reset { background: #2ecc71; }
+
+    .sessions {
+      margin-top: 15px;
+      color: white;
+      font-size: 12px;
+    }
